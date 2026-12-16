@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "vip.calder.wallabywidget.devicelabel",
+    "Name": "Wallaby Widget — Computer Label",
+    "Description": "Show the local hostname and a custom second line",
+    "Icon": "computer",
+    "Version": "1.1.0",
+    "License": "MIT",
+    "Category": "System Information"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
