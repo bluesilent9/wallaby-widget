@@ -1,6 +1,6 @@
-# Codex Reserve
+# Wallaby Widget
 
-Two independent local widgets in one project: the Android app in `app/`
+Formerly Codex Reserve. Independent widgets in one project: the Android app in `app/`
 and the Plasma 6 desktop and optional lock-screen packages in `kubuntu/`.
 Each uses its own signed-in Codex data. The two devices do not talk to each
 other, and there is no shared account proxy.
@@ -15,13 +15,6 @@ An unavailable reset count does not produce an invented balance.
   Use `kubuntu/package.sh` to produce the bundled installer ZIP.
 - **Android:** use Java 17 and Android SDK 36. Existing installations need
   the same signing key for an in-place APK update. See the app notes below.
-
-## Rebuild or reinstall
-
-- **Kubuntu Plasma 6:** install the `zip` and `unzip` utilities if needed, then run `bash kubuntu/package.sh` from this checkout. Unpack `release-artifacts/Codex-Reserve-Kubuntu.zip` and run `./install.sh` as your normal user. Enable the lock-screen wallpaper in Screen Locking → Appearance if wanted. The current Kubuntu build is **1.0.4** and includes the borderless widget backdrop and the photo-picker fix.
-- **Android:** on Linux, install JDK 17 and Android SDK 36, configure the SDK, then run `./gradlew testDebugUnitTest assembleDebug`. For an update over an existing signed release, use its original Android signing key from a separate secure backup. This repo contains no signing key or account data.
-
-[Back to Wallaby Suite](https://bluesilent9.github.io/wallaby-suite/)
 
 ## Android app
 
