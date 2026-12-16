@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Codex Usage</string>
-    <string name="tile_name">Codex Usage</string>
-    <string name="widget_name">Codex Usage</string>
+    <string name="app_name">Wallaby Widget</string>
+    <string name="tile_name">Wallaby Widget</string>
+    <string name="widget_name">Wallaby Widget</string>
     <string name="widget_heading">Codex</string>
     <string name="widget_description">Codex and Spark usage with manual resets</string>
     <string name="widget_logo_description">OpenAI Codex</string>

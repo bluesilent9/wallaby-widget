@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the two Plasma 6 packages for the current user. No sudo needed.
+# Install the Plasma 6 packages for the current user. No sudo needed.
 set -euo pipefail
 cd "$(dirname "$0")"
 background=0
@@ -12,7 +12,7 @@ while (($#)); do
     shift
 done
 command -v kpackagetool6 >/dev/null
-packages=(Codex-Reserve.plasmoid Codex-Reserve-Lockscreen.zip)
+packages=(Codex-Reserve.plasmoid Codex-Reserve-Lockscreen.zip Wallaby-Computer-Label.plasmoid)
 for f in "${packages[@]}" codex-reserve.py codex-reserve.service codex-reserve.timer; do
     [[ -f $f ]] || { echo "Missing bundled file: $f" >&2; exit 1; }
 done
@@ -31,6 +31,13 @@ install_package() {
 install -D -m 0755 codex-reserve.py "$HOME/.local/libexec/codex-reserve.py"
 install_package Plasma/Applet plasmoids "$desktop_id" "${packages[0]}"
 install_package Plasma/Wallpaper wallpapers "$locker_id" "${packages[1]}"
+install_package Plasma/Applet plasmoids vip.calder.wallabywidget.devicelabel "${packages[2]}"
+command -v kwriteconfig6 >/dev/null
+local_name="$(hostname)"
+[[ "$local_name" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*$ ]] || { echo "Invalid local hostname" >&2; exit 1; }
+if [[ $local_name != *.* ]]; then local_name="$local_name.local"; fi
+mkdir -p "$config_home"
+kwriteconfig6 --file "$config_home/wallaby-widget-label.ini" --group General --key hostname "$local_name"
 
 # Copy a pre-existing static lock-screen photo to the *new* wallpaper only.
 # Never change the selected wallpaper type, unlocking, or the desktop photo.
@@ -60,5 +67,5 @@ else
         systemctl --user daemon-reload
     fi
 fi
-printf '%s\n' 'Add Codex Reserve using Plasma’s Add Widgets menu.' \
-    'Optional: in Screen Locking → Appearance, select Codex Reserve (photo + ring), drag the preview, and Apply.'
+printf '%s\n' 'Add Codex Reserve and Computer Label using Plasma’s Add Widgets menu.' \
+    'Optional: in Screen Locking → Appearance, select Wallaby Widget (photo + ring + label), drag the preview, and Apply.'

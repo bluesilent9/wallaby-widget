@@ -2,10 +2,10 @@
   "KPackageStructure": "Plasma/Wallpaper",
   "KPlugin": {
     "Id": "au.calder.codexreserve.lockscreen",
-    "Name": "Codex Reserve (photo + ring)",
-    "Description": "A chosen photo and the last Codex Reserve reading",
+    "Name": "Wallaby Widget (photo + ring + label)",
+    "Description": "Photo, Codex Reserve ring and local computer label",
     "Icon": "preferences-desktop-wallpaper",
-    "Version": "0.2.2",
+    "Version": "0.3.0",
     "License": "MIT",
     "Authors": [
       {

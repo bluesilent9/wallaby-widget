@@ -13,6 +13,18 @@ WallpaperItem {
         anchors.fill: parent
         imageSetting: root.configuration ? (root.configuration.Image || "") : ""
     }
+    ComputerLabel {
+        id: deviceLabel
+        scaleFactor: Math.max(0.25, Math.min(1.5, root.width / 3840, root.height / 2160))
+        maxLabelWidth: root.width * 0.75
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        anchors.margins: Math.round(50 * scaleFactor)
+        width: implicitWidth
+        height: implicitHeight
+        visible: hasHostname
+        z: 1
+    }
     Item {
         id: ringGroup
         readonly property real scaleSetting: root.configuration ? Number(root.configuration.RingScale || 0.17) : 0.17

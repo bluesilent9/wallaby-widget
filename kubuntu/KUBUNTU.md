@@ -7,7 +7,7 @@ Codex installation on this computer supplies usage; nothing is fetched from
 your Android widget and no reset is ever redeemed by the widget.
 
 Optional: in **System Settings → Screen Locking → Appearance**, choose
-**Codex Reserve (photo + ring)**. The installer carries across a static
+**Wallaby Widget (photo + ring + label)**. The installer carries across a static
 lock-screen photo if Plasma has one saved as its Image wallpaper.
 Otherwise use **Choose photo** to pick the same file (or another one).
 Drag the ring in the preview, size it if desired, then click **Apply**.
@@ -28,3 +28,14 @@ The number in the ring is **+N** when N earned Codex resets are confirmed.
 In this case the ring shows current usage, clockwise. With no confirmed
 banked reset the usual reserve, used-percentage and countdown displays apply.
 No Dot balance, Anthropic usage, other provider or paid credit balance is used.
+
+## Computer label (Kubuntu only)
+
+Add **Wallaby Widget — Computer Label** from Plasma's Add Widgets picker and
+drag it into the bottom-right corner of your desktop. Right-click it and choose
+**Edit computer label…** to set the gold line. This is a single per-user setting;
+the lock screen reads the same text the next time it opens. Leave it blank to
+hide the second line. The installer reads the computer's hostname and adds
+`.local` for a short hostname. The running desktop label also refreshes the hostname for both surfaces.
+The wallpaper plugin automatically positions the label in the lower-right
+corner. Use an unlabelled photo to avoid seeing two labels.
