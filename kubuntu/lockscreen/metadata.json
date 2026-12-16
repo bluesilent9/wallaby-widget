@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "au.calder.codexreserve.lockscreen",
+    "Name": "Codex Reserve (photo + ring)",
+    "Description": "A chosen photo and the last Codex Reserve reading",
+    "Icon": "preferences-desktop-wallpaper",
+    "Version": "0.2.2",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Codex Reserve contributors"
+      }
+    ]
+  },
+  "X-KDE-ParentApp": "org.kde.plasmashell"
+}

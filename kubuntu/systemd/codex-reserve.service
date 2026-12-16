@@ -1,0 +1,7 @@
+[Unit]
+Description=Update the opt-in Codex Reserve lock-screen cache
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/libexec/codex-reserve.py --quiet
+TimeoutStartSec=20

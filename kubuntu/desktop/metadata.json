@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "vip.calder.codexreserve",
+    "Name": "Codex Reserve",
+    "Description": "An angular pace, usage and earned-reset gauge for Codex only",
+    "Icon": "speedometer",
+    "Version": "1.0.4",
+    "License": "MIT",
+    "Category": "System Information",
+    "Authors": [
+      {
+        "Name": "David Calder"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

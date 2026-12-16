@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh the local Codex Reserve cache while awake
+
+[Timer]
+OnStartupSec=10
+OnUnitActiveSec=30
+AccuracySec=2
+
+[Install]
+WantedBy=timers.target
